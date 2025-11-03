@@ -1,0 +1,7 @@
+# requirements.txt
+pandas
+selenium
+webdriver-manager
+tqdm
+openai  # ++ ADD ++
+pydantic # ++ ADD ++

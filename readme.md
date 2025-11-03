@@ -1,6 +1,9 @@
 ## 环境配置
 安装python环境
+```cmd
 pip install -r requirements.txt
+```
+
 
 ## 使用说明
 
